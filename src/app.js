@@ -577,7 +577,7 @@ function fillRow(s, region, row) {
   const st = el.querySelector(".st"), med = el.querySelector(".med"), meta = el.querySelector(".meta");
   if (!row || row.state === "pending") {
     barsInto(bars, null);
-    st.className = "st"; med.textContent = "—"; meta.textContent = ours(region) ? t("t_wait") : t("r_pending");
+    st.className = "st"; med.textContent = "—"; meta.textContent = t("r_pending");
     return;
   }
   if (row.state === "noprobe") { barsInto(bars, null); st.className = "st"; med.textContent = "—"; meta.textContent = t("r_noprobe"); return; }
