@@ -327,6 +327,7 @@ function start() {
   } else {
     buildRows(state);
     renderRows(state);
+    renderServers(state);   // the server lines show their waiting state from the first moment, not once an answer arrives
   }
   setGo(true);
   drawVerdict(state);
@@ -1009,7 +1010,7 @@ async function runOursOnly(quotaShort) {
   noteShow(quotaShort ? t("quota_servers", { min: Math.ceil((quotaReset || 3600) / 60) }) : "");
   showQuotaLine(false);   // the result area now carries this run's sentence
   $("kpis").hidden = true;
-  buildRows(state); renderRows(state); drawVerdict(state);
+  buildRows(state); renderRows(state); renderServers(state); drawVerdict(state);
   await runServers(state);
   if (state.id !== id) return;
   if (!state.servers.some(x => x.row)) {
