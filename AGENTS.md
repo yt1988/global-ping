@@ -10,7 +10,7 @@ Global Ping answers "how does this domain or IP answer ICMP from around the worl
 look?". Three parts:
 
 - **The page** (`src/`, built into `public/`): runs in the visitor's browser. Calls Globalping's API for the 16-region
-  view, and our own servers (Tokyo, Shanghai) for the second view. The measurement model (`src/model.mjs`) is shared with the
+  view, and our own servers (Los Angeles, Nuremberg, Tokyo, Shanghai) for the second view. The measurement model (`src/model.mjs`) is shared with the
   Worker and the tests.
 - **The Worker** (`src/worker.js`): only runs for shared result links (`/r/<code>`), to give their preview a title.
   Everything else is a static file.
