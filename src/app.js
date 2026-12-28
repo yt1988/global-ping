@@ -823,7 +823,7 @@ async function resultLink(s) {
 $("shareBtn").addEventListener("click", async () => {
   const s = state; if (!s) return;
   const link = await resultLink(s);
-  const mod = await import("/assets/share/share.js?v=11").catch(() => null);
+  const mod = await import("/assets/share/share.js?v=12").catch(() => null);
   if (!mod) { window.msShareDown && window.msShareDown(); return; }
   const { share } = mod;
   const v = { title: t(s.verdict.k === "tokyo" ? "v_tokyo" : "v_" + s.verdict.k, { a: s.verdict.a, b: s.verdict.b }), k: s.verdict.k };
@@ -976,7 +976,7 @@ if (sp) {
     $("gpProgress").textContent = state.tokyoOnly ? "" : t("prog", { done: state.rows.filter(r => r && r.state !== "pending").length, of: REGIONS.length });
     $("tokyoFallback").hidden = true;
     showQuotaLine(false);   // the shared result is on the page
-    const { received } = await import("/assets/share/share.js?v=11");
+    const { received } = await import("/assets/share/share.js?v=12");
     recv = received({ lang: D.lang, ts: state.ts, at: $("verdict"), test: () => start() });
   }).catch(() => {
     $("verdict").hidden = false;
