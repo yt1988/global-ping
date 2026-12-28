@@ -298,8 +298,3 @@ select option, select optgroup { background-color: var(--panel); color: var(--fg
 @keyframes quota-flash { 50% { opacity: .3; } }
 /* a partial result is neither good nor bad: the probes that answered are real, the rest simply did not return */
 .dot.idle { background: var(--muted); }
-
-/* Share v12's received-result banner stacks on phones; there .ms-recv-t's 220px flex basis becomes a height and
-   leaves a blank 220px block above the button. Keep the text at its natural height (share.css loads after this file,
-   so use a child selector to win without touching the shared copy). */
-@media (max-width: 520px) { .ms-recv > .ms-recv-t { flex: 0 0 auto; } }

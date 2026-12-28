@@ -61,6 +61,7 @@
    --ink is the accent; --t1…--t5 keep the site-wide meaning; add a tool color in here, never outside. */
 :root {
   --ink: #b45309;
+  --ink-fg: #ffffff;
   --ok: #15803d;
   --warn: #b45309;
   --bad: #dc2626;
@@ -71,6 +72,7 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --ink: #fbbf24;
+  --ink-fg: #2a1600;
   --ok: #4ade80;
   --warn: #fbbf24;
   --bad: #f87171;
@@ -81,6 +83,7 @@
 } }
 :root[data-theme="dark"] {
   --ink: #fbbf24;
+  --ink-fg: #2a1600;
   --ok: #4ade80;
   --warn: #fbbf24;
   --bad: #f87171;
